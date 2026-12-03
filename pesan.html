@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan | Formulir Pemesanan Jersey Real Madrid</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">SPESIALIS JERSEY RESMI REAL MADRID CF — GRATIS PENGIRIMAN SELURUH INDONESIA</div>
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="brand-logo">
+            <div class="three-stripes"><span></span><span></span><span></span></div>
+            <div class="brand-text">MADRIDISTA <small>| JERSEY STORE</small></div>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" >Home</a></li>
+<li><a href="produk.html" >Produk</a></li>
+<li><a href="tentang.html" >Tentang</a></li>
+<li><a href="layanan.html" >Layanan</a></li>
+<li><a href="pesan.html" class="active">Pesan</a></li>
+<li><a href="keranjang.html" class="cart-nav">🛒 Keranjang <span class="cart-count">0</span></a></li>
+
+        </ul>
+    </nav>
+</header>
+    <section class="page-banner">
+        <div class="page-banner-inner">
+            <div class="breadcrumb">HOME / PESAN JERSEY</div>
+            <h1>FORMULIR PEMESANAN JERSEY</h1>
+            <p>Pilih model jersey Real Madrid, ukuran, serta opsi custom nameset Anda. Total biaya akan dihitung otomatis.</p>
+        </div>
+    </section>
+    <main class="container">
+        <div class="grid-2">
+            <div class="form-box">
+                <form id="orderForm">
+                    <div class="form-group"><label for="nama">Nama Lengkap *</label><input type="text" id="nama" class="form-control" placeholder="Masukkan nama lengkap Anda" required></div>
+                    <div class="form-group"><label for="whatsapp">Nomor WhatsApp *</label><input type="tel" id="whatsapp" class="form-control" placeholder="Contoh: 081234567890" required></div>
+                    <div class="form-group">
+                        <label for="jerseySelect">Pilih Koleksi Jersey Real Madrid *</label>
+                        <select id="jerseySelect" class="form-control">
+                            <option value="rm-home-auth" data-price="1499000">Real Madrid Home Authentic — Rp 1.499.000</option>
+                            <option value="rm-home-rep" data-price="1150000">Real Madrid Home Stadium — Rp 1.150.000</option>
+                            <option value="rm-away" data-price="1199000">Real Madrid Away Jersey — Rp 1.199.000</option>
+                            <option value="rm-third" data-price="1199000">Real Madrid Third Jersey — Rp 1.199.000</option>
+                            <option value="rm-ucl" data-price="1650000">Real Madrid 15 UCL Winners Jersey — Rp 1.650.000</option>
+                            <option value="rm-retro" data-price="1350000">Real Madrid 1999/2000 Retro Jersey — Rp 1.350.000</option>
+                        <option value="rm-black" data-price="1299000">Real Madrid Black Jersey — Rp 1.299.000</option>
+                        <option value="rm-away-2425" data-price="1249000">Real Madrid Away Jersey 24/25 — Rp 1.249.000</option>
+                        <option value="rm-away-2526" data-price="1599000">Real Madrid Away Authentic 25/26 — Rp 1.599.000</option>
+                        </select>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label for="sizeSelect">Ukuran *</label>
+                            <select id="sizeSelect" class="form-control"><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option><option value="XL">XL</option><option value="XXL">XXL</option></select>
+                        </div>
+                        <div class="form-group"><label for="qty">Jumlah (Pcs) *</label><input type="number" id="qty" class="form-control" value="1" min="1" max="50" required></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="patchSelect">Opsi Patch Lengan</label>
+                        <select id="patchSelect" class="form-control">
+                            <option value="none" data-price="0">Tanpa Patch Tambahan (Polos)</option>
+                            <option value="laliga" data-price="85000">Patch La Liga + Sponsor HP (+Rp 85.000)</option>
+                            <option value="ucl" data-price="110000">Patch UCL Starball + 15 Titles (+Rp 110.000)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                            <input type="checkbox" id="customNameset" style="width: 18px; height: 18px;">
+                            <span>Tambah Custom Nameset (+Rp 150.000 / pcs)</span>
+                        </label>
+                    </div>
+                    <div id="customFields" style="display: none; background: var(--ad-gray-light); padding: 1.2rem; border: 1px solid var(--ad-border); margin-bottom: 1.4rem;">
+                        <div class="form-group"><label for="customName">Nama Punggung</label><input type="text" id="customName" class="form-control" placeholder="Contoh: MBAPPÉ atau BELLINGHAM"></div>
+                        <div class="form-group" style="margin-bottom: 0;"><label for="customNumber">Nomor Punggung</label><input type="number" id="customNumber" class="form-control" placeholder="Contoh: 9 atau 5" min="1" max="99"></div>
+                    </div>
+                    <div class="form-group"><label for="alamat">Alamat Pengiriman Lengkap *</label><textarea id="alamat" class="form-control" rows="3" placeholder="Jalan, Kecamatan, Kota/Kabupaten, Kode Pos" required></textarea></div>
+                    <button type="submit" class="btn-adidas" style="width: 100%; justify-content: center;">KIRIM PESANAN SEKARANG &rarr;</button>
+                </form>
+            </div>
+            <div>
+                <div class="summary-panel">
+                    <h3 style="font-size: 1.2rem; font-weight: 900; text-transform: uppercase; margin-bottom: 1rem; border-bottom: 2px solid var(--ad-black); padding-bottom: 0.8rem;">RINGKASAN PESANAN</h3>
+                    <div class="summary-line"><span>Produk:</span><strong id="sumProduct">Real Madrid Home Authentic</strong></div>
+                    <div class="summary-line"><span>Jumlah:</span><span id="sumQty">1 PCS</span></div>
+                    <div class="summary-line"><span>Patch Lengan:</span><span id="sumPatch">Tanpa Patch</span></div>
+                    <div class="summary-line"><span>Custom Nameset:</span><span id="sumNameset">Polos</span></div>
+                    <div class="summary-total"><span>TOTAL ESTIMASI</span><span id="sumTotal">Rp 1.499.000</span></div>
+                    <p style="font-size: 0.8rem; color: var(--ad-gray-mid); margin-top: 1.2rem;">Setelah menekan tombol kirim, detail pesanan Anda akan otomatis diteruskan ke WhatsApp Admin untuk konfirmasi pembayaran dan pengiriman.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section class="promo-strip">
+    <h2>DAPATKAN JERSEY REAL MADRID IMPIANMU SEKARANG</h2>
+    <a href="pesan.html" class="btn-adidas">PESAN JERSEY SEKARANG &rarr;</a>
+</section>
+<footer>
+    <div class="footer-inner">
+        <div class="footer-col">
+            <h4>MADRIDISTA JERSEY STORE</h4>
+            <ul>
+                <li>Toko khusus perlengkapan & jersey resmi Real Madrid CF.</li>
+                <li>100% Original Authentic & Stadium Version.</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>NAVIGASI HALAMAN</h4>
+            <ul>
+                <li><a href="index.html">1. Home</a></li>
+                <li><a href="produk.html">2. Produk Jersey</a></li>
+                <li><a href="tentang.html">3. Tentang Kami</a></li>
+                <li><a href="layanan.html">4. Layanan Custom</a></li>
+                <li><a href="pesan.html">5. Form Pesan</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>KONTAK & OPERASIONAL</h4>
+            <ul>
+                <li>WhatsApp: +62 896-8504-9450</li>
+                <li>Email: order@madridistajersey.id</li>
+                <li>Jam Buka: 09.00 – 21.00 WIB</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-copy">
+        &copy; 2026 Madridista Jersey Store. Khusus Koleksi Real Madrid CF.
+    </div>
+</footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
